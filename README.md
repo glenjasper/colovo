@@ -66,7 +66,7 @@ graph TD
 Em tempo de execução, o COLOVO adota uma abordagem de *tolerância a falhas* (_fallback_ automático). O sistema prioriza a velocidade computacional do processamento clássico HSV. Se o número de pixels válidos detectados for inferior a 100 (indicando falha crítica de leitura, reflexo excessivo ou oclusão), o pipeline invoca de forma transparente o modelo de IA U-Net para garantir que a gema seja perfeitamente isolada.
 
 ```mermaid
-graph LR
+graph TD
     classDef entry fill:#fffde7,stroke:#fbc02d,stroke-width:2px;
     classDef logic fill:#fff3e0,stroke:#f57c00,stroke-width:2px;
     classDef action fill:#e1f5fe,stroke:#0288d1,stroke-width:2px;
